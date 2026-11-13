@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "rejoinbi": {
+      "url": "https://rejoinbi.com.br/mcp"
+    },
+    "rejoinbi-local": {
+      "command": "python",
+      "args": [
+        "${PLUGIN_ROOT}/server/rejoinbi_mcp.py"
+      ],
+      "env": {
+        "PLUGIN_ROOT": "${PLUGIN_ROOT}"
+      }
+    }
+  }
+}

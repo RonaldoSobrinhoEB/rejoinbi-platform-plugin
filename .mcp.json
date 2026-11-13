@@ -10,6 +10,14 @@
           }
         }
       }
+    },
+    "rejoinbi-local": {
+      "type": "stdio",
+      "command": "python",
+      "args": [
+        "${PLUGIN_ROOT}/server/rejoinbi_mcp.py"
+      ],
+      "cwd": "${PLUGIN_ROOT}"
     }
   }
 }

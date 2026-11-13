@@ -1,0 +1,50 @@
+{
+  "name": "rejoinbi",
+  "version": "0.8.0",
+  "requires_local_executor": true,
+  "description": "Operate Rejoin BI workspaces, uploads, pages and deployments from Codex, with a public read-only release validator.",
+  "author": {
+    "name": "Ronaldo Sobrinho",
+    "url": "https://github.com/RonaldoSobrinhoEB"
+  },
+  "homepage": "https://rejoinbi.com.br",
+  "repository": "https://github.com/RonaldoSobrinhoEB/rejoinbi-platform-plugin",
+  "license": "Proprietary",
+  "keywords": [
+    "rejoinbi",
+    "business-intelligence",
+    "dashboards",
+    "workspace",
+    "scoped-automation",
+    "plugin-validation",
+    "release-management",
+    "mcp"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Rejoin BI",
+    "shortDescription": "Operate and validate Rejoin BI releases",
+    "longDescription": "Rejoin BI connects ChatGPT and Codex to two complementary MCP servers. The public read-only service at https://rejoinbi.com.br/mcp validates rejoinbi-app.json manifests, checks whether upload paths stay project-relative or are unsafe, explains full versus changed-files deployment choices, maps common errors to safe next steps, and returns release-readiness checklists. The bundled local server drives scripts/rejoinbi.py, a scoped CLI that connects to one Rejoin BI platform address you choose so you can inspect workspaces, upload and publish dashboards, transfer project files and work with managed databases. Every remote command must declare an exact operation scope, and the areas for user records, direct permissions and permission groups stay isolated behind an explicit identity scope and confirmation flags. The local CLI runs with Python 3.11 or newer and requires an authenticated Rejoin BI account. The plugin hosts no server of its own and never acts outside the platform address you select.",
+    "developerName": "Ronaldo Sobrinho",
+    "category": "Developer Tools",
+    "capabilities": [
+      "Interactive",
+      "Read",
+      "Write"
+    ],
+    "websiteURL": "https://rejoinbi.com.br",
+    "privacyPolicyURL": "https://rejoinbi.com.br/privacy",
+    "supportURL": "https://github.com/RonaldoSobrinhoEB/rejoinbi-platform-plugin/issues",
+    "termsOfServiceURL": "https://rejoinbi.com.br/terms",
+    "defaultPrompt": [
+      "Validate this rejoinbi-app.json manifest",
+      "Connect to my Rejoin BI platform",
+      "List Rejoin BI workspaces",
+      "Check these upload paths before I publish"
+    ],
+    "brandColor": "#004090",
+    "composerIcon": "./assets/app-icon.png",
+    "logo": "./assets/app-icon.png"
+  }
+}
