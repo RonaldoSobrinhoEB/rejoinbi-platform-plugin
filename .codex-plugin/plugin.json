@@ -1,8 +1,8 @@
 {
-  "name": "rejoinbi",
-  "version": "0.8.0",
+  "name": "rejoinbi-desktop-manager",
+  "version": "1.0.1",
   "requires_local_executor": true,
-  "description": "Operate Rejoin BI workspaces, uploads, pages and deployments from Codex, with a public read-only release validator.",
+  "description": "Operate Rejoin BI workspaces, files, managed SQLite databases, platform settings and deployments from Codex, with a separate public read-only validator.",
   "author": {
     "name": "Ronaldo Sobrinho",
     "url": "https://github.com/RonaldoSobrinhoEB"
@@ -24,8 +24,8 @@
   "mcpServers": "./.mcp.json",
   "interface": {
     "displayName": "Rejoin BI",
-    "shortDescription": "Operate and validate Rejoin BI releases",
-    "longDescription": "Rejoin BI connects ChatGPT and Codex to two complementary MCP servers. The public read-only service at https://rejoinbi.com.br/mcp validates rejoinbi-app.json manifests, checks whether upload paths stay project-relative or are unsafe, explains full versus changed-files deployment choices, maps common errors to safe next steps, and returns release-readiness checklists. The bundled local server drives scripts/rejoinbi.py, a scoped CLI that connects to one Rejoin BI platform address you choose so you can inspect workspaces, upload and publish dashboards, transfer project files and work with managed databases. Every remote command must declare an exact operation scope, and the areas for user records, direct permissions and permission groups stay isolated behind an explicit identity scope and confirmation flags. The local CLI runs with Python 3.11 or newer and requires an authenticated Rejoin BI account. The plugin hosts no server of its own and never acts outside the platform address you select.",
+    "shortDescription": "Operate and validate Rejoin BI",
+    "longDescription": "Rejoin BI connects ChatGPT and Codex to two separate MCP services. The public read-only service at https://rejoinbi.com.br/mcp validates manifests, upload paths, deployment choices, common errors and release readiness. The local desktop service runs the Rejoin BI CLI: inspect workspaces and files; upload selected files or full projects; edit existing text files with hash conflict protection; remove files with exact-path confirmation; deploy pages and dashboards; manage persistent SQLite databases, CSV imports/exports and local SQLite migrations; and operate the documented platform settings for pages, workspaces, RLS, branding, AI providers, communications, audit, uploads, gateway and runtime. The internal platform database is diagnostics-only. Every remote operation requires the tenant address you choose and its exact operation scope; destructive and identity changes keep their command-specific confirmations. The local CLI requires Python 3.11+, requests and an authenticated account.",
     "developerName": "Ronaldo Sobrinho",
     "category": "Developer Tools",
     "capabilities": [
@@ -39,7 +39,6 @@
     "termsOfServiceURL": "https://rejoinbi.com.br/terms",
     "defaultPrompt": [
       "Validate this rejoinbi-app.json manifest",
-      "Connect to my Rejoin BI platform",
       "List Rejoin BI workspaces",
       "Check these upload paths before I publish"
     ],
